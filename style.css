@@ -1,0 +1,436 @@
+/* ============================
+   RESET GLOBAL
+============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #000000;
+}
+
+/* ============================
+   HEADER
+============================ */
+header {
+    background-color: #111111; /* noir très foncé */
+    padding: 20px 50px;
+}
+
+.container-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.logo .prenom {
+    color: #3ddc97; /* vert */
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #ffffff;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+nav ul li a.active {
+    color: #3ddc97; /* vert turquoise pour page active */
+}
+
+nav ul li a:hover {
+    color: #3ddc97;
+}
+
+/* ============================
+   HERO SECTION (ACCUEIL)
+============================ */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 50px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.hero-text p {
+    font-size: 32px;
+    line-height: 1.4;
+}
+
+.hero-text .prenom {
+    color: #3ddc97; /* vert turquoise */
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 15px 30px;
+    background-color: #3ddc97;
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+.btn:hover {
+    background-color: #2ecc71;
+    justify-content: center;
+}
+
+.hero-image {
+    flex: 1;
+    display: flex;
+    margin-right: 0;
+    padding: 0;
+    justify-content: center;
+}
+
+.hero-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ============================
+   SECTION À PROPOS
+============================ */
+.apropos {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 100px 50px;
+    background-color: #ffffff;
+    gap: 50px;
+}
+
+.apropos-text {
+    flex: 1;
+}
+
+.apropos-text h2 {
+    text-align: center;
+    font-size: 32px;
+    color: #3ddc97; /* vert clair turquoise */
+    margin-bottom: 30px;
+}
+
+.apropos-text p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+.apropos-text .highlight {
+    color: #3ddc97; /* mots en vert clair */
+    font-weight: 600;
+}
+
+.btn-cv {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #3ddc97; /* vert turquoise clair */
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 8px;
+    border: none;
+    transition: background-color 0.3s;
+}
+
+.btn-cv:hover {
+    background-color: #2ecc71;
+}
+
+.apropos-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.apropos-image img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%; /* cercle parfait */
+    border: 4px solid #3ddc97; /* bordure verte turquoise */
+}
+
+/* ============================
+   SECTION MES PROJETS
+============================ */
+.projets {
+    padding: 100px 50px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.projets h2 {
+    font-size: 32px;
+    color: #3ddc97; /* vert turquoise clair */
+    margin-bottom: 50px;
+}
+
+.projets-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.carte-projet {
+    width: 300px;
+    padding: 20px;
+    background-color: #f9f9f9; /* fond clair */
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.carte-projet:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0,0,0,0.1);
+}
+
+.carte-projet h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #333333;
+}
+
+.carte-projet p {
+    font-size: 16px;
+    color: #555555;
+    margin-bottom: 10px;
+}
+
+.carte-projet .tags {
+    color: #999999;
+    margin-bottom: 20px;
+}
+
+.btn-projet {
+    background-color: #3ddc97; /* vert turquoise clair */
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: background-color 0.3s;
+}
+
+.btn-projet:hover {
+    background-color: #2ecc71;
+}
+
+/* ============================
+   SECTION MES COMPÉTENCES
+============================ */
+.competences {
+    padding: 100px 50px;
+    background-color: #ffffff;
+}
+
+.competences h2 {
+    text-align: center;
+    font-weight: bold;
+    font-size: 28px;
+    color: #333333; /* gris foncé */
+    margin-bottom: 50px;
+}
+
+.competences-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.competences-block {
+    width: 45%;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+}
+
+.competences-block h3 {
+    text-align: center;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill span {
+    display: block;
+    font-size: 16px;
+    color: #333333;
+    margin-bottom: 5px;
+}
+
+.skill-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #ddd;
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.skill-level {
+    height: 100%;
+    background-color: #3ddc97; /* vert turquoise */
+    border-radius: 5px;
+}
+
+/* ============================
+   SECTION CONTACT
+============================ */
+.contact {
+    background-color: #121212; /* fond très sombre */
+    color: #ffffff;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Poppins', sans-serif;
+}
+
+.contact-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.contact-title h2 {
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.contact-title p {
+    font-size: 20px;
+}
+
+.contact-title .highlight {
+    color: #3ddc97; /* vert turquoise clair */
+    font-weight: 600;
+}
+
+.contact-form {
+    max-width: 600px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Labels */
+.form-group label {
+  margin-bottom: 5px;
+  font-size: 14px;
+  font-weight: bold;
+  color: #ccc;
+  text-align: left;
+}
+
+/* Ligne prénom + nom */
+#contact-form .row {
+  display: flex;
+  gap: 15px;
+  width: 100%;
+}
+
+#contact-form .row .form-group {
+  flex: 1;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    color: #333333;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+    resize: none;
+}
+
+.contact-form textarea {
+    height: 350px;
+}
+
+.contact-form button {
+    width: 200px;
+    align-self: center;
+    padding: 12px 0;
+    background-color: #3ddc97; /* vert clair */
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.contact-form button:hover {
+    background-color: #2ecc71; /* un peu plus foncé au hover */
+}
+
+/* Footer déjà défini */
+footer {
+  background-color: #f9f9f9;
+  padding: 12px 30px;
+  font-family: Arial, sans-serif;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #e0e0e0;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-left {
+  margin: 0;
+}
+
+.footer-right {
+  margin: 0;
+  color: #777;
+}
+
+.highlight {
+  color: #2ecc71;
+  font-weight: 500;
+}
+

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio personnel : Contact</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+    <div class="container-header">
+        <div class="logo">
+            KAMGA <span class="prenom">NAOMI</span>
+        </div>
+        <nav>
+            <ul>
+                <li><a id="link-accueil" href="index.html">Accueil</a></li>
+                <li><a id="link-apropos" href="apropos.html">À propos</a></li>
+                <li><a id="link-projets" href="projets.html">Projets</a></li>
+                <li><a id="link-competences" href="competences.html">Compétences</a></li>
+                <li><a id="link-contact" href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div>
+ </header> 
+
+    <!-- SECTION CONTACT -->
+  <section class="contact">
+    <div class="contact-title">
+        <h2>Vous avez un <span class="highlight">projet en tête ?</span></h2>
+        <p>N'hésitez pas à me <span class="highlight">contacter</span></p>
+    </div>
+
+    <form class="contact-form">
+        <!-- Ligne 1 : prénom et nom -->
+      <div class="row">
+       <div class="form-group">
+         <label for="prenom">Votre prénom</label>
+         <input type="text" id="prenom" name="prenom" required>
+       </div>
+       <div class="form-group">
+         <label for="nom">Votre nom</label>
+         <input type="text" id="nom" name="nom" required>
+       </div>
+      </div>
+        <!-- Ligne 2 : sujet -->
+         <label> Votre sujet </label>
+        <input type="text" name="sujet" required>
+        <!-- Ligne 3 : message -->
+        <textarea name="message" required></textarea>
+        <!-- Ligne 4 : bouton -->
+        <button type="submit">Envoyer</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-container">
+      <p class="footer-left">
+        Designed by <span class="highlight">Naomi</span> with HTML CSS JS
+      </p>
+      <p class="footer-right">
+        Tous droits réservés - 2025
+      </p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+
+ </body>
+</html>
